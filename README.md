@@ -1,24 +1,31 @@
-# Hello
+# Hey, I'm Andrej 👋
 
-I'm a full-stack developer who loves making web technologies simple and user-friendly.
-It's important to me that software doesn't create headaches, but rather helps people—quickly, clearly, and effectively. 
+**Full-Stack Developer · DevOps · AI Automation**
+
+I build scalable web applications, design backend systems, and manage cloud infrastructure.
+
+Passionate about clean architecture, automation, and making complex technologies simple and accessible.
 
 ---
 
-## My stack
-- **Frontend:** JavaScript, TypeScript, Next.js, React, HTML, CSS  
-- **Backend:** Node.js, PHP, Go, Python, SQL, PostgreSQL, Supabase 
-- **DevOps / Tools:** Linux, Git, AWS, Proxmox, Grafana, Docker, Bash
+## 🛠 Tech Stack
+
+- **Languages:** Go, TypeScript, JavaScript, PHP, Python, SQL, Bash
+- **Frontend:** React, Next.js, HTML, CSS
+- **Backend:** Go, Node.js, PHP, REST API
+- **Mobile:** Flutter, Dart
+- **Databases:** PostgreSQL, MySQL, Supabase
+- **DevOps:** Linux, AWS, Docker, Proxmox, Nginx, Grafana, CI/CD
+- **AI:** AI Agents, MCP, LLM Integrations
+
 ---
 
-🌍 Always exploring new tools and technologies  
+## 📊 GitHub Activity
 
 <p align="center">
-   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Father1993&layout=compact&theme=tokyonight">
+  <img src="https://streak-stats.demolab.com?user=Father1993&theme=tokyonight&hide_border=true&background=00000000" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Father1993&show_icons=true&theme=tokyonight" height="165">
-   
-  <img src="https://streak-stats.demolab.com?user=Father1993&theme=tokyonight" height="165">
-</p>
+---
+
+🌍 Always learning, building, and exploring new technologies.
